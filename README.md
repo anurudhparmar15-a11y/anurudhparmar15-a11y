@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Anurudh Singh Parmar 👋
 
-<!--
-**anurudhparmar15-a11y/anurudhparmar15-a11y** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech CSE (AI/ML) student at <Your University>.
+I like building things with code and learning something new every day.
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+|----------|--------------|
+| Languages | Python, JavaScript, HTML, CSS, Bash |
+| Tools | Git, GitHub, Linux (Ubuntu/WSL2), VS Code |
+| Concepts | REST APIs, Shell Scripting, Version Control |
+
+## Projects
+
+- [DeveloperPortfolio](https://github.com/anurudhparmar15-a11y/DeveloperPortfolio): Linux docs, shell scripts, API work and my portfolio website
+
+## Connect with me
+
+- [LinkedIn](https://www.linkedin.com/in/anurudh-parmar-a2a0aa432)
+
