@@ -12,6 +12,8 @@ I like building things with code and learning something new every day.
 | Concepts | REST APIs, Shell Scripting, Version Control |
 
 ## Projects
+- [CSE103 Lab — LAB 3](https://github.com/anurudhparmar15-a11y/cse103-lab-LAB3)
+  Git workflows, API interaction, and Markdown documentation
 
 - [DeveloperPortfolio](https://github.com/anurudhparmar15-a11y/DeveloperPortfolio): Linux docs, shell scripts, API work and my portfolio website
 
